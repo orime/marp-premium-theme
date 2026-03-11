@@ -1,0 +1,25 @@
+{
+  "name": "marp-premium-theme",
+  "version": "1.0.0",
+  "description": "A modern, premium glassmorphism theme for Marp presentations",
+  "main": "theme/premium.css",
+  "scripts": {
+    "start": "marp -s example/",
+    "build": "marp example/slides.md --theme theme/premium.css -o dist/presentation.html",
+    "pdf": "marp example/slides.md --theme theme/premium.css --pdf -o dist/presentation.pdf",
+    "watch": "marp -w example/slides.md --theme theme/premium.css"
+  },
+  "keywords": [
+    "marp",
+    "theme",
+    "presentation",
+    "markdown",
+    "glassmorphism",
+    "css"
+  ],
+  "author": "Antigravity AI Assistant & Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^3.4.0"
+  }
+}
